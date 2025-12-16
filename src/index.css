@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  background-color: #fafaf8;
+}
+/* Center the entire app */
+.todo-app {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Title */
+.todo-app h1 {
+  margin-bottom: 15px;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+/* Input field */
+.todo-app input {
+  width: 75%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.todo-app input:focus {
+  border-color: #6c63ff;
+  box-shadow: 0px 0px 5px rgba(108, 99, 255, 0.5);
+}
+
+/* Add button */
+.todo-app button {
+  padding: 10px 15px;
+  margin-left: 10px;
+  margin-top: 14px;
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.todo-app button:hover {
+  background: #554dd9;
+}
+
+/* Todo list */
+.todo-app ul {
+  margin-top: 20px;
+  padding: 0;
+}
+
+.todo-app li {
+  list-style: none;
+  background: #f3f3f3;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Delete button */
+.todo-app li button {
+  background: #ff4d4d;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.todo-app li button:hover {
+  background: #e04444;
+}
